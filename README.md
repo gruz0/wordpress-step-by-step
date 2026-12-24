@@ -4,14 +4,14 @@ Launching your fully prepared WordPress website in just one day? 🤔
 
 Check out this mind map for the step-by-step guide!
 
-This repository is made for the [#buildinpublic](https://twitter.com/hashtag/buildinpublic) community by [@itmistakes_com](https://twitter.com/itmistakes_com).
+This repository is made for the [#buildinpublic](https://twitter.com/hashtag/buildinpublic) community by [Alex Kadyrov](https://alexkadyrov.com).
 
 ![MindMap](./wordpress-step-by-step.png)
 
 ## Prepare
 
 - [ ] Register email for a project (GMail, etc.)
-  - [ ] [Read our blog post](https://futuage.com/posts/how-to-activate-application-passwords-for-your-google-account/)
+  - [ ] [Read how application passwords work](https://support.google.com/accounts/answer/185833)
   - [ ] Configure 2FA
   - [ ] Configure application passwords
   - [ ] Generate application password for sending email from WordPress
@@ -33,7 +33,7 @@ This repository is made for the [#buildinpublic](https://twitter.com/hashtag/bui
 
 - [ ] [Google Webmaster](https://developers.google.com/) (Console) using your project's email
 - [ ] [Google Analytics](https://marketingplatform.google.com/about/analytics/) using your project's email
-- [ ] [UptimeRobot](https://futuage.com/posts/uptimerobot-setup-guide/) (monitoring)
+- [ ] [UptimeRobot](https://uptimerobot.com/) (monitoring)
 - [ ] [Canva](https://canva.com/)
 
 ## Configure WordPress
